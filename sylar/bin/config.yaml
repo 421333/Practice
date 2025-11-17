@@ -1,0 +1,72 @@
+logs:
+  - name: root
+    level: info
+    formatter: "%d%T%m%n"
+    appenders:
+      - type: FileLogAppender
+        file: log.txt
+        level: debug
+      - type: StdoutLogAppender
+        level: fatal
+  - name: system
+    level: debug
+    formatter: "%d%T%m%n"
+    appenders:
+      - type: FileLogAppender
+        file: system.log
+        # level: debug
+      - type: StdoutLogAppender
+        # level: error
+        formatter: "%d%T%p%T%c%T%f:%l%T%m%n"
+
+# system:
+#   port: 9900
+#   value: 15
+#   # int_vec: [10,20] 两种格式都支持
+#   int_vec:
+#     - 10
+#     - 20
+#   int_list: [30,40,50]  # 冒号： 后面必须空一格
+#   int_set: [30,40,50,30,30] 
+#   int_unordered_set: [30,40,50,30,30] 
+#   string_int_map:
+#     key1: 10
+#     key2: 20
+#   string_int_unordered_map:
+#     key1: 10
+#     key2: 20
+#     key3: 30
+#     key4: 40
+# class:
+#   person:
+#     name: sylar
+#     age: 18
+#     sex: true
+#   map:
+#     sylar:
+#       name: sylar
+#       age: 18
+#       sex: true
+#     wcong:
+#       name: wcong
+#       age: 20
+#       sex: false
+#     liang:
+#       name: liang
+#       age: 22
+#       sex: true
+#   vec_map:
+#     key1:
+#       - name: sylar
+#         age: 18
+#         sex: true
+#       - name: wcong
+#         age: 20
+#         sex: false
+#     key2:
+#       - name: liang
+#         age: 22
+#         sex: true
+#       - name: wcong
+#         age: 20
+#         sex: false

@@ -1,0 +1,62 @@
+[
+  {
+    "directory": "/home/wcong/code/code/practice/sylar/build",
+    "command": "/usr/bin/c++ -Dsylar_EXPORTS -I/home/wcong/code/code/practice/sylar/src  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -fPIC -o CMakeFiles/sylar.dir/src/log.cc.o -c /home/wcong/code/code/practice/sylar/src/log.cc",
+    "file": "/home/wcong/code/code/practice/sylar/src/log.cc"
+  },
+  {
+    "directory": "/home/wcong/code/code/practice/sylar/build",
+    "command": "/usr/bin/c++ -Dsylar_EXPORTS -I/home/wcong/code/code/practice/sylar/src  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -fPIC -o CMakeFiles/sylar.dir/src/util.cc.o -c /home/wcong/code/code/practice/sylar/src/util.cc",
+    "file": "/home/wcong/code/code/practice/sylar/src/util.cc"
+  },
+  {
+    "directory": "/home/wcong/code/code/practice/sylar/build",
+    "command": "/usr/bin/c++ -Dsylar_EXPORTS -I/home/wcong/code/code/practice/sylar/src  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -fPIC -o CMakeFiles/sylar.dir/src/config.cc.o -c /home/wcong/code/code/practice/sylar/src/config.cc",
+    "file": "/home/wcong/code/code/practice/sylar/src/config.cc"
+  },
+  {
+    "directory": "/home/wcong/code/code/practice/sylar/build",
+    "command": "/usr/bin/c++  -I/home/wcong/code/code/practice/sylar/src  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -o CMakeFiles/test_log.dir/tests/test_log.cc.o -c /home/wcong/code/code/practice/sylar/tests/test_log.cc",
+    "file": "/home/wcong/code/code/practice/sylar/tests/test_log.cc"
+  },
+  {
+    "directory": "/home/wcong/code/code/practice/sylar/build",
+    "command": "/usr/bin/c++  -I/home/wcong/code/code/practice/sylar/src  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -o CMakeFiles/test_config.dir/tests/test_config.cc.o -c /home/wcong/code/code/practice/sylar/tests/test_config.cc",
+    "file": "/home/wcong/code/code/practice/sylar/tests/test_config.cc"
+  },
+  {
+    "directory": "/home/wcong/code/code/practice/wcong/build",
+    "command": "/usr/bin/c++ -Dwcong_EXPORTS -I/home/wcong/code/code/practice/wcong/src  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -fPIC -o CMakeFiles/wcong.dir/src/log.cc.o -c /home/wcong/code/code/practice/wcong/src/log.cc",
+    "file": "/home/wcong/code/code/practice/wcong/src/log.cc"
+  },
+  {
+    "directory": "/home/wcong/code/code/practice/wcong/build",
+    "command": "/usr/bin/c++ -Dwcong_EXPORTS -I/home/wcong/code/code/practice/wcong/src  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -fPIC -o CMakeFiles/wcong.dir/src/util.cc.o -c /home/wcong/code/code/practice/wcong/src/util.cc",
+    "file": "/home/wcong/code/code/practice/wcong/src/util.cc"
+  },
+  {
+    "directory": "/home/wcong/code/code/practice/wcong/build",
+    "command": "/usr/bin/c++  -I/home/wcong/code/code/practice/wcong/src  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -o CMakeFiles/test.dir/tests/test_log.cc.o -c /home/wcong/code/code/practice/wcong/tests/test_log.cc",
+    "file": "/home/wcong/code/code/practice/wcong/tests/test_log.cc"
+  },
+  {
+    "directory": "/home/wcong/code/code/practice/httpparse/build",
+    "command": "/usr/bin/c++    -g -Wall -std=gnu++17 -o CMakeFiles/http_parse.dir/main.cpp.o -c /home/wcong/code/code/practice/httpparse/main.cpp",
+    "file": "/home/wcong/code/code/practice/httpparse/main.cpp"
+  },
+  {
+    "directory": "/home/wcong/code/code/practice/kvstore/build",
+    "command": "/usr/bin/c++    -g -Wall -std=gnu++17 -o CMakeFiles/kv_store.dir/KvStore.cpp.o -c /home/wcong/code/code/practice/kvstore/KvStore.cpp",
+    "file": "/home/wcong/code/code/practice/kvstore/KvStore.cpp"
+  },
+  {
+    "directory": "/home/wcong/code/code/practice/kvstore/build",
+    "command": "/usr/bin/c++    -g -Wall -std=gnu++17 -o CMakeFiles/kv_store.dir/main.cpp.o -c /home/wcong/code/code/practice/kvstore/main.cpp",
+    "file": "/home/wcong/code/code/practice/kvstore/main.cpp"
+  },
+  {
+    "directory": "/home/wcong/code/code/practice/kvstoretemplate/build",
+    "command": "/usr/bin/c++    -g -Wall -std=gnu++17 -o CMakeFiles/kv_store.dir/main.cpp.o -c /home/wcong/code/code/practice/kvstoretemplate/main.cpp",
+    "file": "/home/wcong/code/code/practice/kvstoretemplate/main.cpp"
+  }
+]

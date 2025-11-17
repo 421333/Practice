@@ -1,0 +1,1 @@
+/usr/bin/c++  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 CMakeFiles/test_config.dir/tests/test_config.cc.o -o ../bin/test_config  -Wl,-rpath,/home/wcong/code/cpp_code/practice/sylar/lib ../lib/libsylar.so _deps/yaml-cpp-build/libyaml-cpp.a 

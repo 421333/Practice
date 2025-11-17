@@ -1,0 +1,3 @@
+/home/wcong/code/cpp_code/practice/connectionpool/build/CMakeFiles/connection_pool.dir
+/home/wcong/code/cpp_code/practice/connectionpool/build/CMakeFiles/edit_cache.dir
+/home/wcong/code/cpp_code/practice/connectionpool/build/CMakeFiles/rebuild_cache.dir

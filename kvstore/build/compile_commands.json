@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/home/wcong/code/code/practice/kvstore/build",
+  "command": "/usr/bin/c++    -g -Wall -std=gnu++17 -o CMakeFiles/kv_store.dir/KvStore.cpp.o -c /home/wcong/code/code/practice/kvstore/KvStore.cpp",
+  "file": "/home/wcong/code/code/practice/kvstore/KvStore.cpp"
+},
+{
+  "directory": "/home/wcong/code/code/practice/kvstore/build",
+  "command": "/usr/bin/c++    -g -Wall -std=gnu++17 -o CMakeFiles/kv_store.dir/main.cpp.o -c /home/wcong/code/code/practice/kvstore/main.cpp",
+  "file": "/home/wcong/code/code/practice/kvstore/main.cpp"
+}
+]

@@ -1,0 +1,172 @@
+[
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build",
+  "command": "/usr/bin/c++ -DYAML_CPP_STATIC_DEFINE -Dsylar_EXPORTS -I/home/wcong/code/cpp_code/practice/sylar/src -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -fPIC -o CMakeFiles/sylar.dir/src/log.cc.o -c /home/wcong/code/cpp_code/practice/sylar/src/log.cc",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/src/log.cc"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build",
+  "command": "/usr/bin/c++ -DYAML_CPP_STATIC_DEFINE -Dsylar_EXPORTS -I/home/wcong/code/cpp_code/practice/sylar/src -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -fPIC -o CMakeFiles/sylar.dir/src/util.cc.o -c /home/wcong/code/cpp_code/practice/sylar/src/util.cc",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/src/util.cc"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build",
+  "command": "/usr/bin/c++ -DYAML_CPP_STATIC_DEFINE -Dsylar_EXPORTS -I/home/wcong/code/cpp_code/practice/sylar/src -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -fPIC -o CMakeFiles/sylar.dir/src/config.cc.o -c /home/wcong/code/cpp_code/practice/sylar/src/config.cc",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/src/config.cc"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build",
+  "command": "/usr/bin/c++ -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/src -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -o CMakeFiles/test_log.dir/tests/test_log.cc.o -c /home/wcong/code/cpp_code/practice/sylar/tests/test_log.cc",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/tests/test_log.cc"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build",
+  "command": "/usr/bin/c++ -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/src -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include  -rdynamic -std=c++11 -Wall -Wextra -Werror -Wno-unused -Wno-deprecated-declarations -g -O0 -o CMakeFiles/test_config.dir/tests/test_config.cc.o -c /home/wcong/code/cpp_code/practice/sylar/tests/test_config.cc",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/tests/test_config.cc"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/binary.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/binary.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/binary.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/convert.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/convert.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/convert.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/depthguard.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/depthguard.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/depthguard.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/directives.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/directives.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/directives.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/emit.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/emit.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/emit.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/emitfromevents.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/emitfromevents.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/emitfromevents.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/emitter.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/emitter.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/emitter.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/emitterstate.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/emitterstate.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/emitterstate.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/emitterutils.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/emitterutils.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/emitterutils.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/exceptions.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/exceptions.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/exceptions.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/exp.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/exp.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/exp.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/memory.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/memory.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/memory.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/node.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/node.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/node.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/node_data.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/node_data.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/node_data.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/nodebuilder.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/nodebuilder.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/nodebuilder.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/nodeevents.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/nodeevents.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/nodeevents.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/null.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/null.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/null.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/ostream_wrapper.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/ostream_wrapper.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/ostream_wrapper.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/parse.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/parse.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/parse.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/parser.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/parser.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/parser.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/regex_yaml.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/regex_yaml.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/regex_yaml.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/scanner.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/scanner.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/scanner.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/scanscalar.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/scanscalar.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/scanscalar.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/scantag.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/scantag.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/scantag.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/scantoken.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/scantoken.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/scantoken.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/simplekey.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/simplekey.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/simplekey.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/singledocparser.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/singledocparser.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/singledocparser.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/stream.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/stream.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/stream.cpp"
+},
+{
+  "directory": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-build",
+  "command": "/usr/bin/c++ -DYAML_CPP_NO_CONTRIB -DYAML_CPP_STATIC_DEFINE -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/include -I/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src -fPIC -std=gnu++11 -o CMakeFiles/yaml-cpp.dir/src/tag.cpp.o -c /home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/tag.cpp",
+  "file": "/home/wcong/code/cpp_code/practice/sylar/build/_deps/yaml-cpp-src/src/tag.cpp"
+}
+]

@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/wcong/code/code/practice/kvstoretemplate/build",
+  "command": "/usr/bin/c++    -g -Wall -std=gnu++17 -o CMakeFiles/kv_store.dir/main.cpp.o -c /home/wcong/code/code/practice/kvstoretemplate/main.cpp",
+  "file": "/home/wcong/code/code/practice/kvstoretemplate/main.cpp"
+}
+]

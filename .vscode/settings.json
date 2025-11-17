@@ -1,0 +1,23 @@
+{
+  // clangd 配置（Cursor 的 C/C++ 扩展使用 clangd）
+  "clangd.path": "/usr/bin/clangd",
+  "clangd.arguments": [
+    "--compile-commands-dir=${workspaceFolder}",
+    "--background-index",
+    "--clang-tidy",
+    "--completion-style=detailed",
+    "--header-insertion=iwyu"
+  ],
+  
+  // 文件关联
+  "files.associations": {
+    "*.h": "cpp",
+    "*.cc": "cpp",
+    "*.cpp": "cpp",
+    "*.hpp": "cpp",
+    "iosfwd": "cpp"
+  },
+  
+  // CMake 配置
+  "cmake.configureOnOpen": false
+}

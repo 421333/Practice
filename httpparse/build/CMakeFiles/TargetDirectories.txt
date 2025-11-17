@@ -1,0 +1,3 @@
+/home/wcong/code/code/practice/httpparse/build/CMakeFiles/http_parse.dir
+/home/wcong/code/code/practice/httpparse/build/CMakeFiles/edit_cache.dir
+/home/wcong/code/code/practice/httpparse/build/CMakeFiles/rebuild_cache.dir

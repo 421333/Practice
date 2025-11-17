@@ -1,0 +1,1 @@
+/usr/bin/c++  -g -Wall CMakeFiles/kv_store.dir/main.cpp.o -o ../bin/kv_store 

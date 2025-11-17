@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/home/wcong/code/code/practice/httpparse/build",
+  "command": "/usr/bin/c++    -g -Wall -std=gnu++17 -o CMakeFiles/http_parse.dir/main.cpp.o -c /home/wcong/code/code/practice/httpparse/main.cpp",
+  "file": "/home/wcong/code/code/practice/httpparse/main.cpp"
+}
+]

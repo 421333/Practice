@@ -1,0 +1,3 @@
+/home/wcong/code/code/practice/kvstore/build/CMakeFiles/kv_store.dir
+/home/wcong/code/code/practice/kvstore/build/CMakeFiles/edit_cache.dir
+/home/wcong/code/code/practice/kvstore/build/CMakeFiles/rebuild_cache.dir
